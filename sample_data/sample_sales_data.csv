@@ -1,0 +1,31 @@
+Order_ID,Order_Date,Region,Product_Category,Product,Customer_Segment,Units_Sold,Unit_Price,Revenue,Discount,Profit
+ORD-001,2024-01-05,North,Electronics,Laptop,Corporate,2,899.99,1799.98,0.05,270.00
+ORD-002,2024-01-07,South,Office Supplies,Desk Chair,Small Business,5,149.99,749.95,0.10,112.49
+ORD-003,2024-01-10,East,Electronics,Smartphone,Consumer,3,699.99,2099.97,0.00,419.99
+ORD-004,2024-01-12,West,Furniture,Standing Desk,Corporate,1,499.99,499.99,0.15,49.99
+ORD-005,2024-01-15,North,Office Supplies,Printer Paper,Small Business,20,9.99,199.80,0.00,59.94
+ORD-006,2024-01-18,South,Electronics,Tablet,Consumer,4,449.99,1799.96,0.10,269.99
+ORD-007,2024-01-20,East,Furniture,Bookshelf,Consumer,2,189.99,379.98,0.05,56.99
+ORD-008,2024-01-22,West,Electronics,Laptop,Small Business,3,899.99,2699.97,0.10,404.99
+ORD-009,2024-01-25,North,Office Supplies,Stapler,Consumer,15,12.99,194.85,0.00,77.94
+ORD-010,2024-01-28,South,Furniture,Office Chair,Corporate,6,299.99,1799.94,0.15,179.99
+ORD-011,2024-02-02,East,Electronics,Monitor,Corporate,4,349.99,1399.96,0.05,209.99
+ORD-012,2024-02-05,West,Office Supplies,Notebooks,Consumer,30,4.99,149.70,0.00,59.88
+ORD-013,2024-02-08,North,Electronics,Smartphone,Corporate,2,699.99,1399.98,0.10,209.99
+ORD-014,2024-02-10,South,Furniture,Filing Cabinet,Small Business,3,229.99,689.97,0.10,103.49
+ORD-015,2024-02-14,East,Office Supplies,Whiteboard,Corporate,2,89.99,179.98,0.05,35.99
+ORD-016,2024-02-17,West,Electronics,Tablet,Corporate,5,449.99,2249.95,0.15,224.99
+ORD-017,2024-02-20,North,Furniture,Standing Desk,Small Business,2,499.99,999.98,0.10,99.99
+ORD-018,2024-02-22,South,Electronics,Laptop,Consumer,1,899.99,899.99,0.00,179.99
+ORD-019,2024-02-25,East,Office Supplies,Desk Organiser,Consumer,10,19.99,199.90,0.05,69.96
+ORD-020,2024-02-28,West,Furniture,Bookshelf,Corporate,4,189.99,759.96,0.10,113.99
+ORD-021,2024-03-03,North,Electronics,Monitor,Small Business,3,349.99,1049.97,0.05,157.49
+ORD-022,2024-03-06,South,Office Supplies,Printer Paper,Consumer,25,9.99,249.75,0.00,74.92
+ORD-023,2024-03-09,East,Electronics,Smartphone,Small Business,4,699.99,2799.96,0.10,419.99
+ORD-024,2024-03-12,West,Furniture,Office Chair,Consumer,3,299.99,899.97,0.05,134.99
+ORD-025,2024-03-15,North,Office Supplies,Stapler,Corporate,8,12.99,103.92,0.00,41.56
+ORD-026,2024-03-18,South,Electronics,Tablet,Small Business,2,449.99,899.98,0.05,134.99
+ORD-027,2024-03-20,East,Furniture,Filing Cabinet,Consumer,1,229.99,229.99,0.00,45.99
+ORD-028,2024-03-23,West,Electronics,Laptop,Corporate,4,899.99,3599.96,0.15,539.99
+ORD-029,2024-03-26,North,Office Supplies,Whiteboard,Small Business,3,89.99,269.97,0.10,40.49
+ORD-030,2024-03-29,South,Furniture,Standing Desk,Corporate,2,499.99,999.98,0.15,99.99
